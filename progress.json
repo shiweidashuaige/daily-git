@@ -1,0 +1,15 @@
+{
+  "nextIndex": 2,
+  "schedule": "每天 12:00 (Asia/Shanghai) 发布一篇",
+  "account": "shiweidashuaige",
+  "repoUrl": "https://github.com/shiweidashuaige/daily-git",
+  "repoPath": "C:\\Users\\21929\\Documents\\GitHub\\daily-git",
+  "published": [
+    {
+      "index": 1,
+      "date": "2026-12-19",
+      "title": "Git 三大区域与文件状态：搞懂 add、commit 到底发生了什么",
+      "file": "articles/001-git-three-areas.md"
+    }
+  ]
+}
