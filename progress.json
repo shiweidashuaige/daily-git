@@ -1,5 +1,5 @@
 {
-  "nextIndex": 2,
+  "nextIndex": 3,
   "schedule": "每天 12:00 (Asia/Shanghai) 发布一篇",
   "account": "shiweidashuaige",
   "repoUrl": "https://github.com/shiweidashuaige/daily-git",
@@ -10,6 +10,12 @@
       "date": "2026-12-19",
       "title": "Git 三大区域与文件状态：搞懂 add、commit 到底发生了什么",
       "file": "articles/001-git-three-areas.md"
+    },
+    {
+      "index": 2,
+      "date": "2026-12-20",
+      "title": ".git 目录里到底有什么：objects、refs、HEAD 逐个看",
+      "file": "articles/002-inside-git-directory.md"
     }
   ]
 }

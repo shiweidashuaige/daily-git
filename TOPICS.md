@@ -6,7 +6,7 @@
 ## 基础与心智模型
 
 - [x] Git 三大区域与文件状态：搞懂 add、commit 到底发生了什么
-- [ ] `.git` 目录里到底有什么（objects / refs / HEAD 逐个看）
+- [x] `.git` 目录里到底有什么（objects / refs / HEAD 逐个看）
 - [ ] 三种对象 blob、tree、commit 是什么关系：一次提交的解剖
 - [ ] 内容寻址与 SHA-1：为什么 Git 几乎不会弄丢你的代码
 - [ ] detached HEAD 是什么：什么时候会遇到、怎么安全离开

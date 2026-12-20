@@ -17,6 +17,7 @@
 | 期数 | 日期 | 标题 |
 | --- | --- | --- |
 | #001 | 2026-12-19 | [Git 三大区域与文件状态：搞懂 add、commit 到底发生了什么](articles/001-git-three-areas.md) |
+| #002 | 2026-12-20 | [`.git` 目录里到底有什么：objects、refs、HEAD 逐个看](articles/002-inside-git-directory.md) |
 
 ## 订阅方式
 
