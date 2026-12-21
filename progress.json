@@ -1,5 +1,5 @@
 {
-  "nextIndex": 3,
+  "nextIndex": 4,
   "schedule": "每天 12:00 (Asia/Shanghai) 发布一篇",
   "account": "shiweidashuaige",
   "repoUrl": "https://github.com/shiweidashuaige/daily-git",
@@ -16,6 +16,12 @@
       "date": "2026-12-20",
       "title": ".git 目录里到底有什么：objects、refs、HEAD 逐个看",
       "file": "articles/002-inside-git-directory.md"
+    },
+    {
+      "index": 3,
+      "date": "2026-12-21",
+      "title": "三种对象 blob、tree、commit 是什么关系：一次提交的解剖",
+      "file": "articles/003-blob-tree-commit.md"
     }
   ]
 }
