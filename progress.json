@@ -1,5 +1,5 @@
 {
-  "nextIndex": 4,
+  "nextIndex": 5,
   "schedule": "每天 12:00 (Asia/Shanghai) 发布一篇",
   "account": "shiweidashuaige",
   "repoUrl": "https://github.com/shiweidashuaige/daily-git",
@@ -22,6 +22,12 @@
       "date": "2026-12-21",
       "title": "三种对象 blob、tree、commit 是什么关系：一次提交的解剖",
       "file": "articles/003-blob-tree-commit.md"
+    },
+    {
+      "index": 4,
+      "date": "2026-12-23",
+      "title": "内容寻址与 SHA-1：为什么 Git 几乎不会弄丢你的代码",
+      "file": "articles/004-content-addressing-sha1.md"
     }
   ]
 }

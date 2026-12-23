@@ -19,6 +19,7 @@
 | #001 | 2026-12-19 | [Git 三大区域与文件状态：搞懂 add、commit 到底发生了什么](articles/001-git-three-areas.md) |
 | #002 | 2026-12-20 | [`.git` 目录里到底有什么：objects、refs、HEAD 逐个看](articles/002-inside-git-directory.md) |
 | #003 | 2026-12-21 | [三种对象 blob、tree、commit 是什么关系：一次提交的解剖](articles/003-blob-tree-commit.md) |
+| #004 | 2026-12-23 | [内容寻址与 SHA-1：为什么 Git 几乎不会弄丢你的代码](articles/004-content-addressing-sha1.md) |
 
 ## 订阅方式
 
