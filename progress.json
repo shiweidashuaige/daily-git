@@ -1,5 +1,5 @@
 {
-  "nextIndex": 5,
+  "nextIndex": 6,
   "schedule": "每天 12:00 (Asia/Shanghai) 发布一篇",
   "account": "shiweidashuaige",
   "repoUrl": "https://github.com/shiweidashuaige/daily-git",
@@ -28,6 +28,12 @@
       "date": "2026-12-23",
       "title": "内容寻址与 SHA-1：为什么 Git 几乎不会弄丢你的代码",
       "file": "articles/004-content-addressing-sha1.md"
+    },
+    {
+      "index": 5,
+      "date": "2026-12-24",
+      "title": "引用 refs 与 HEAD 的本质：分支只是一个 41 字节的文件",
+      "file": "articles/005-refs-and-head.md"
     }
   ]
 }
