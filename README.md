@@ -22,6 +22,7 @@
 | #004 | 2026-12-23 | [内容寻址与 SHA-1：为什么 Git 几乎不会弄丢你的代码](articles/004-content-addressing-sha1.md) |
 | #005 | 2026-12-24 | [引用 refs 与 HEAD 的本质：分支只是一个 41 字节的文件](articles/005-refs-and-head.md) |
 | #006 | 2026-12-25 | [`.gitignore` 的正确写法：目录、通配符、取反与已跟踪文件的坑](articles/006-gitignore-patterns.md) |
+| #007 | 2026-12-26 | [detached HEAD 是什么：什么时候会遇到、怎么安全离开](articles/007-detached-head.md) |
 
 ## 订阅方式
 

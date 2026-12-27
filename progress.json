@@ -1,5 +1,5 @@
 {
-  "nextIndex": 7,
+  "nextIndex": 8,
   "schedule": "每天 12:00 (Asia/Shanghai) 发布一篇",
   "account": "shiweidashuaige",
   "repoUrl": "https://github.com/shiweidashuaige/daily-git",
@@ -40,6 +40,12 @@
       "date": "2026-12-25",
       "title": ".gitignore 的正确写法：目录、通配符、取反与已跟踪文件的坑",
       "file": "articles/006-gitignore-patterns.md"
+    },
+    {
+      "index": 7,
+      "date": "2026-12-26",
+      "title": "detached HEAD 是什么：什么时候会遇到、怎么安全离开",
+      "file": "articles/007-detached-head.md"
     }
   ]
 }
