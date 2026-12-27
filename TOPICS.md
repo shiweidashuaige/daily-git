@@ -17,7 +17,7 @@
 ## 提交与历史
 
 - [ ] 写好 Commit Message：Conventional Commits 实战规范
-- [ ] git log 的实用姿势：--oneline / --graph / --grep / -S 各能解决什么问题
+- [x] git log 的实用姿势：--oneline / --graph / --grep / -S 各能解决什么问题
 - [ ] git show 与 git diff：读懂每一次改动的四种 diff
 - [ ] git blame 进阶：-w -M -L 让追溯代码归属更精准
 - [ ] git commit --amend：修改最后一次提交的正确姿势与危险边界

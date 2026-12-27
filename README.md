@@ -23,6 +23,7 @@
 | #005 | 2026-12-24 | [引用 refs 与 HEAD 的本质：分支只是一个 41 字节的文件](articles/005-refs-and-head.md) |
 | #006 | 2026-12-25 | [`.gitignore` 的正确写法：目录、通配符、取反与已跟踪文件的坑](articles/006-gitignore-patterns.md) |
 | #007 | 2026-12-26 | [detached HEAD 是什么：什么时候会遇到、怎么安全离开](articles/007-detached-head.md) |
+| #008 | 2026-12-27 | [git log 的实用姿势：--oneline / --graph / --grep / -S 各能解决什么问题](articles/008-git-log-usage.md) |
 
 ## 订阅方式
 
