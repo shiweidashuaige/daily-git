@@ -1,5 +1,5 @@
 {
-  "nextIndex": 10,
+  "nextIndex": 11,
   "schedule": "每天 12:00 (Asia/Shanghai) 发布一篇",
   "account": "shiweidashuaige",
   "repoUrl": "https://github.com/shiweidashuaige/daily-git",
@@ -58,6 +58,12 @@
       "date": "2026-12-28",
       "title": "git stash 正确用法：暂存现场、查看、恢复与 pop 冲突处理",
       "file": "articles/009-git-stash.md"
+    },
+    {
+      "index": 10,
+      "date": "2026-12-29",
+      "title": "git merge 的三种结果：fast-forward、三方合并与冲突",
+      "file": "articles/010-merge-three-outcomes.md"
     }
   ]
 }

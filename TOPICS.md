@@ -28,7 +28,7 @@
 ## 分支与合并
 
 - [ ] 分支的本质：创建分支为什么是零成本的
-- [ ] git merge 的三种结果：fast-forward、三方合并与冲突
+- [x] git merge 的三种结果：fast-forward、三方合并与冲突
 - [ ] --no-ff 与 --squash 合并策略怎么选：一条 PR 的完整对比
 - [ ] 解决冲突的标准流程：<<<<<<< 到 git add 的每一步该做什么
 - [x] git stash 正确用法：暂存现场、查看、恢复与 pop 冲突处理
