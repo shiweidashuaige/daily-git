@@ -31,7 +31,7 @@
 - [ ] git merge 的三种结果：fast-forward、三方合并与冲突
 - [ ] --no-ff 与 --squash 合并策略怎么选：一条 PR 的完整对比
 - [ ] 解决冲突的标准流程：<<<<<<< 到 git add 的每一步该做什么
-- [ ] git stash 正确用法：暂存现场、查看、恢复与 pop 冲突处理
+- [x] git stash 正确用法：暂存现场、查看、恢复与 pop 冲突处理
 - [ ] git switch 与 git restore：新命令终于把 checkout 讲清楚了
 - [ ] origin/main 到底是什么：远程追踪分支与 upstream 设置
 - [ ] git branch 管理技巧：-d -D -m -vv 与批量清理已合并分支

@@ -1,5 +1,5 @@
 {
-  "nextIndex": 9,
+  "nextIndex": 10,
   "schedule": "每天 12:00 (Asia/Shanghai) 发布一篇",
   "account": "shiweidashuaige",
   "repoUrl": "https://github.com/shiweidashuaige/daily-git",
@@ -52,6 +52,12 @@
       "date": "2026-12-27",
       "title": "git log 的实用姿势：--oneline / --graph / --grep / -S 各能解决什么问题",
       "file": "articles/008-git-log-usage.md"
+    },
+    {
+      "index": 9,
+      "date": "2026-12-28",
+      "title": "git stash 正确用法：暂存现场、查看、恢复与 pop 冲突处理",
+      "file": "articles/009-git-stash.md"
     }
   ]
 }
