@@ -26,6 +26,7 @@
 | #008 | 2026-12-27 | [git log 的实用姿势：--oneline / --graph / --grep / -S 各能解决什么问题](articles/008-git-log-usage.md) |
 | #009 | 2026-12-28 | [git stash 正确用法：暂存现场、查看、恢复与 pop 冲突处理](articles/009-git-stash.md) |
 | #010 | 2026-12-29 | [git merge 的三种结果：fast-forward、三方合并与冲突](articles/010-merge-three-outcomes.md) |
+| #011 | 2026-12-30 | [git commit --amend：修改最后一次提交的正确姿势与危险边界](articles/011-commit-amend.md) |
 
 ## 订阅方式
 
