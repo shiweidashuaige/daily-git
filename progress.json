@@ -1,5 +1,5 @@
 {
-  "nextIndex": 12,
+  "nextIndex": 13,
   "schedule": "每天 12:00 (Asia/Shanghai) 发布一篇",
   "account": "shiweidashuaige",
   "repoUrl": "https://github.com/shiweidashuaige/daily-git",
@@ -71,6 +71,12 @@
       "date": "2026-12-30",
       "title": "git commit --amend：修改最后一次提交的正确姿势与危险边界",
       "file": "articles/011-commit-amend.md"
+    },
+    {
+      "index": 12,
+      "date": "2026-12-31",
+      "title": "git alias：把长命令变成肌肉记忆（含 10 个实用别名）",
+      "file": "articles/012-git-alias.md"
     }
   ]
 }
