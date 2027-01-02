@@ -1,5 +1,5 @@
 {
-  "nextIndex": 13,
+  "nextIndex": 14,
   "schedule": "每天 12:00 (Asia/Shanghai) 发布一篇",
   "account": "shiweidashuaige",
   "repoUrl": "https://github.com/shiweidashuaige/daily-git",
@@ -77,6 +77,12 @@
       "date": "2026-12-31",
       "title": "git alias：把长命令变成肌肉记忆（含 10 个实用别名）",
       "file": "articles/012-git-alias.md"
+    },
+    {
+      "index": 13,
+      "date": "2027-01-02",
+      "title": "git show 与 git diff：读懂每一次改动的四种 diff",
+      "file": "articles/013-four-kinds-of-diff.md"
     }
   ]
 }

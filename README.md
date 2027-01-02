@@ -28,6 +28,7 @@
 | #010 | 2026-12-29 | [git merge 的三种结果：fast-forward、三方合并与冲突](articles/010-merge-three-outcomes.md) |
 | #011 | 2026-12-30 | [git commit --amend：修改最后一次提交的正确姿势与危险边界](articles/011-commit-amend.md) |
 | #012 | 2026-12-31 | [git alias：把长命令变成肌肉记忆（含 10 个实用别名）](articles/012-git-alias.md) |
+| #013 | 2027-01-02 | [git show 与 git diff：读懂每一次改动的四种 diff](articles/013-four-kinds-of-diff.md) |
 
 ## 订阅方式
 
